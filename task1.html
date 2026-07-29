@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Gallery (Uniform)</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body{
+        background:#0f172a;
+        font-family:Arial, sans-serif;
+        padding:20px;
+    }
+
+    .gallery{
+        max-width:1200px;
+        margin:auto;
+
+        /* CSS Grid */
+        display:grid;
+        grid-template-columns:repeat(4, 1fr);
+        gap:16px;
+    }
+
+    .gallery img{
+        width:100%;
+        height:220px;
+        object-fit:cover;
+        border-radius:8px;
+        display:block;
+    }
+
+    /* Tablet */
+    @media (max-width:900px){
+        .gallery{
+            grid-template-columns:repeat(2, 1fr);
+        }
+    }
+
+    /* Mobile */
+    @media (max-width:600px){
+        .gallery{
+            grid-template-columns:1fr;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="gallery">
+    <img src="https://picsum.photos/id/1015/600/400" alt="">
+    <img src="https://picsum.photos/id/1016/600/400" alt="">
+    <img src="https://picsum.photos/id/1025/600/400" alt="">
+    <img src="https://picsum.photos/id/1035/600/400" alt="">
+
+    <img src="https://picsum.photos/id/1040/600/400" alt="">
+    <img src="https://picsum.photos/id/1043/600/400" alt="">
+    <img src="https://picsum.photos/id/1050/600/400" alt="">
+    <img src="https://picsum.photos/id/1060/600/400" alt="">
+
+    <img src="https://picsum.photos/id/1074/600/400" alt="">
+    <img src="https://picsum.photos/id/1084/600/400" alt="">
+    <img src="https://picsum.photos/id/1080/600/400" alt="">
+    <img src="https://picsum.photos/id/1090/600/400" alt="">
+</div>
+
+</body>
+</html>

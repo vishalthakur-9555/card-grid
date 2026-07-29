@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        padding:0%;
+        margin: 0%;
+    }
+    .gellery{
+        width: 100%;
+        border: 2px solid black;
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 16px;
+        border: none;
+        
+    }
+    .gellery img{
+        height: 100%;
+        width: 100%;
+        border: 1px solid red;
+        border-radius: 5px;
+        border: none;
+        object-fit: cover;
+        
+    }
+    @media(max-width:700px){
+        .gellery{
+        grid-template-columns: repeat(2,1fr);
+        }
+
+    }
+    </style>
+</head>
+<body>
+    <div class="gellery">
+    <img src="img/a.jpg" alt="">
+    <img src="img/b.jpg" alt="">
+    <img src="img/c.jpg" alt="">
+    <img src="img/d.jpg" alt="">
+    <img src="img/e.jpg" alt="">
+    <img src="img/f.jpg" alt="">
+    <img src="img/i.jpg" alt="">
+    <img src="img/j.jpg" alt="">
+    <img src="img/k.jpg" alt="">
+    <img src="img/l.jpg" alt="">
+    <img src="img/m.jpg" alt="">
+    <img src="img/h.jpg" alt="">
+    </div>
+</body>
+</html>

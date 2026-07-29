@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus Navbar</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    /* padding:60px; */
+}
+
+.navbar{
+    max-width:100%;
+    /* margin:auto; */
+    background:#fff;
+    border:1px solid #e5e5e5;
+    border-radius:8px;
+    padding:25px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 1px 3px rgba(0,0,0,0.03);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-icon{
+    width:40px;
+    height:40px;
+    background:linear-gradient(135deg,#4f46e5,#60a5fa);
+    clip-path:polygon(
+        0 0,
+        40% 0,
+        100% 100%,
+        60% 100%
+    );
+    border-radius:6px;
+}
+
+.logo h2{
+    font-size:22px;
+    color:#111827;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    gap:60px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#111827;
+    font-size:18px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#4f46e5;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <div class="logo-icon"></div>
+        <h2>Nexus</h2>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+</body>
+</html>
